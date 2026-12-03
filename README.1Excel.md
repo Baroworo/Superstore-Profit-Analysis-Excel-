@@ -64,4 +64,4 @@ Excel (Tables, PivotTables, PivotCharts, slicers, formulas such as SUMIFS, COUNT
 
 ## About me
 
-Basit O Aroworowon| www.linkedin.com/in/basit-aroworowon-43555126b| baroworowon@gmail.com
+Basit O Aroworowon | https://www.linkedin.com/in/basit-aroworowon-43555126b/ | baroworowon@gmail.com
